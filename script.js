@@ -74,26 +74,27 @@ function render() {
 
   if (page === "work") {
     renderGallery();
-  } else if (page === "about") {
+
+  } else if (page === "about" || page === "info") {
     main.innerHTML = `
-<section class="text-page">
-  <h1>about</h1>
+      <section class="text-page">
+        <h1>about</h1>
 
-  <p>Cindy Wang</p>
+        <p>Cindy Wang</p>
 
-  <p>
-    Paints and draws<br>
-    Landscapes, things ordinary and otherwise<br>
-    From observation and memory<br>
-    California / New York
-  </p>
+        <p>
+          Paints and draws<br>
+          Landscapes, things ordinary and otherwise<br>
+          From observation and memory<br>
+          California / New York
+        </p>
 
-  <h1 style="margin-top: 40px;">contact</h1>
+        <h1 style="margin-top: 40px;">contact</h1>
 
-  <p>
-    <a href="mailto:xinniias@gmail.com">xinniias@gmail.com</a>
-  </p>
-</section>
+        <p>
+          <a href="mailto:xinniias@gmail.com">xinniias@gmail.com</a>
+        </p>
+      </section>`;
   } else if (page === "cv") {
     main.innerHTML = `
       <section class="text-page">
