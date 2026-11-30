@@ -435,3 +435,38 @@ footer,
   text-decoration: none;
 }
 
+/* PRINTED ARCHIVAL UNDERLINE */
+
+.site-name {
+  position: relative;
+  display: inline-block;
+}
+
+.site-name::after {
+  content: "";
+  display: block;
+  width: 100%;
+  height: 1px;
+  margin-top: 2px;
+  border-radius: 0;
+  background: linear-gradient(
+    90deg,
+    #1F3A60A0 0%,
+    #1F3A6085 8%,
+    #1F3A60AD 17%,
+    #1F3A606B 25%,
+    #1F3A6091 34%,
+    #1F3A60A6 43%,
+    #1F3A607D 52%,
+    #1F3A609C 63%,
+    #1F3A6073 74%,
+    #1F3A60A6 85%,
+    #1F3A608F 94%,
+    #1F3A609E 100%
+  );
+}
+
+.site-header {
+  align-items: center;
+}
+
