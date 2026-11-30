@@ -418,5 +418,20 @@ footer,
   font-size: 16px;
   font-weight: 400;
 }
+/* STAMPED WEBSITE TITLE */
 
+.site-name img {
+  display: block;
+  width: 190px;
+  max-width: 100%;
+  height: auto;
+}
+
+.site-name:hover img {
+  filter: brightness(0);
+}
+
+.site-name:hover {
+  text-decoration: none;
+}
 
