@@ -83,7 +83,7 @@ function render() {
 
   <p>
     Paints and draws<br>
-    Landscapes and ordinary things<br>
+    Landscapes, things ordinary and otherwise<br>
     From observation and memory<br>
     California / New York
   </p>
