@@ -80,7 +80,11 @@ function render() {
       <section class="text-page">
         <h1>about</h1>
 
-        <p>Cindy Wang</p>
+<img src="images/hands.jpeg"
+     alt="Hands"
+     style="display: block; width: 150px; height: auto; margin: 0 0 28px 0;">
+
+<p>Cindy Wang</p>
 
         <p>
           Paints and draws<br>
